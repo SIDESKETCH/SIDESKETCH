@@ -1,25 +1,35 @@
-# ⭕ **ABOUT ME**
-### *Hey, **SIDE** here.*
+<h1 align="center">🔴 SIDESKETCH</h1>
+<p align="center"><strong>Game Design · Creative Direction · Independent Development</strong></p>
+<p align="center"><em>Building my first independent game, one playable step at a time.</em></p>
 
-*Started with **CS50X**, ended up building a portfolio.*
+---
 
-*Pursuing to become a future Game Designer via **#IndieDev**.*
+## 👋 About me
 
-*...but in the meantime, will keep doing projects at **SIDESKETCH STUDIO.***
+Hey, I'm **SIDE**, the creator behind **SIDESKETCH STUDIO**.
 
-# 📑 **MY PROJECTS**
-### 📱 [***CYBERDARK THEME***](https://marketplace.visualstudio.com/items?itemName=SIDESKETCH.cyberdark-theme&ssr=false#overview)
-*A clean **CyberDark extension** theme for [**Visual Studio Code**](https://code.visualstudio.com).*
+I started with CS50x and built a few small projects along the way. I'm currently working on my first original independent video game, learning and experimenting as I go.
 
-### 🕹️ [***SYNTHRIDE***](https://sidesketch.itch.io/synthride)
-*A **retro-synthwave** side scroll racing game built in [**Scratch**](https://scratch.mit.edu/projects/846882109/).*
+I enjoy taking familiar game mechanics and asking how they could work better. My focus is game systems, worldbuilding, storytelling and visual direction. I'm also exploring an AI-assisted development workflow, keeping the creative decisions in human hands.
 
-### 🎲 [***KBK***](https://media.tenor.com/W-42HlChzwAAAAAM/rainn-wilson.gif)
-***#SecretProject** (TBD / TBA).*
+## 🎮 Projects
 
-# 🔗 **CONTACT**
-*Hit me up on **social media** at **[SIDESKETCH.CARRD.CO](https://sidesketch.carrd.co/)***
+| Project | Description | Status |
+|:--|:--|:--|
+| 🎲 **Unannounced Game** | An original independent video game in development. | 🟡 Prototyping |
+| 🎨 [**CyberDark Theme**](https://marketplace.visualstudio.com/items?itemName=SIDESKETCH.cyberdark-theme&ssr=false#overview) | A dark, cyber-inspired color theme for Visual Studio Code. | 🟢 Available |
+| 🕹️ [**SynthRide**](https://sidesketch.itch.io/synthride) | A retro-synthwave side-scrolling racing game built with [Scratch](https://scratch.mit.edu/projects/846882109/). | 🟢 Playable |
 
-# 📊 **DEVELOPMENT ACTIVITY**
+## 🧩 Focus
+
+`Game Design` · `Combat Systems` · `Narrative Design` · `Visual Direction` · `Prototyping`
+
+## 🔗 Connect
+
+[Website & social links](https://sidesketch.carrd.co/) · [itch.io](https://sidesketch.itch.io/) · [GitHub](https://github.com/SIDESKETCH)
+
+---
+
+## 📊 Development activity
 
 [![Development activity over the last 30 days](assets/activity.svg)](https://github.com/SIDESKETCH?tab=overview)
