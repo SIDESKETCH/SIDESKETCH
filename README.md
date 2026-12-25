@@ -23,7 +23,3 @@
 # 📊 **DEVELOPMENT ACTIVITY**
 
 [![Development activity over the last 30 days](assets/activity.svg)](https://github.com/SIDESKETCH?tab=overview)
-
-*Aggregated commits and pull requests across selected projects, including private work. No repository details are disclosed.*
-
-[View native GitHub contributions](https://github.com/SIDESKETCH?tab=overview)
