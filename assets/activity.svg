@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-labelledby="title desc">
 <title id="title">SIDESKETCH development activity</title>
-<desc id="desc">Last 30 UTC days across selected repositories, all branches: 187 unique authored commits, 0 opened pull requests, 1 active commit days. Last 365 UTC days: 187 unique commits across 1 active days. Each square represents one day. Aggregate only.</desc>
+<desc id="desc">Last 30 UTC days across selected repositories, all branches: 214 unique authored commits, 0 opened pull requests, 2 active commit days. Last 365 UTC days: 214 unique commits across 2 active days. Each square represents one day. Aggregate only.</desc>
 <rect x="1" y="1" width="758" height="298" rx="8" fill="#0A0A0A" stroke="#414141"/>
 <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
 <circle cx="37" cy="33" r="7" fill="#E41838"/>
 <text x="54" y="38" fill="#FFFFFF" font-size="17" font-weight="700">DEVELOPMENT ACTIVITY</text>
 <text x="28" y="62" fill="#A3A3A3" font-size="11">LAST 30 DAYS · ALL BRANCHES · SELECTED PROJECTS</text>
 <line x1="28" y1="77" x2="732" y2="77" stroke="#343434"/>
-<text x="28" y="109" fill="#E41838" font-size="28" font-weight="700">187</text>
+<text x="28" y="109" fill="#E41838" font-size="28" font-weight="700">214</text>
 <text x="28" y="127" fill="#CCCCCC" font-size="11">UNIQUE COMMITS</text>
 <text x="275" y="109" fill="#FFFFFF" font-size="28" font-weight="700">0</text>
 <text x="275" y="127" fill="#CCCCCC" font-size="11">PULL REQUESTS OPENED</text>
-<text x="547" y="109" fill="#FFFFFF" font-size="28" font-weight="700">1</text>
+<text x="547" y="109" fill="#FFFFFF" font-size="28" font-weight="700">2</text>
 <text x="547" y="127" fill="#CCCCCC" font-size="11">ACTIVE COMMIT DAYS</text>
 <line x1="28" y1="140" x2="732" y2="140" stroke="#343434"/>
 <text x="28" y="151" fill="#CCCCCC" font-size="10">DAILY COMMITS · LAST 365 DAYS</text>
-<text x="732" y="151" fill="#CCCCCC" font-size="10" text-anchor="end">187 TOTAL</text>
+<text x="732" y="151" fill="#CCCCCC" font-size="10" text-anchor="end">214 TOTAL</text>
 <text x="60.8" y="169" fill="#A3A3A3" font-size="9">Jan</text>
 <text x="124.8" y="169" fill="#A3A3A3" font-size="9">Feb</text>
 <text x="176.0" y="169" fill="#A3A3A3" font-size="9">Mar</text>
@@ -31,7 +31,6 @@
 <text x="39" y="197" fill="#A3A3A3" font-size="9" text-anchor="end">Mon</text>
 <text x="39" y="222" fill="#A3A3A3" font-size="9" text-anchor="end">Wed</text>
 <text x="39" y="248" fill="#A3A3A3" font-size="9" text-anchor="end">Fri</text>
-<rect x="48.0" y="240.0" width="10.6" height="10.6" rx="2" fill="#222228"><title>2025-12-26: 0 commits</title></rect>
 <rect x="48.0" y="252.8" width="10.6" height="10.6" rx="2" fill="#222228"><title>2025-12-27: 0 commits</title></rect>
 <rect x="60.8" y="176.0" width="10.6" height="10.6" rx="2" fill="#222228"><title>2025-12-28: 0 commits</title></rect>
 <rect x="60.8" y="188.8" width="10.6" height="10.6" rx="2" fill="#222228"><title>2025-12-29: 0 commits</title></rect>
@@ -395,8 +394,9 @@
 <rect x="713.6" y="201.6" width="10.6" height="10.6" rx="2" fill="#222228"><title>2026-12-22: 0 commits</title></rect>
 <rect x="713.6" y="214.4" width="10.6" height="10.6" rx="2" fill="#222228"><title>2026-12-23: 0 commits</title></rect>
 <rect x="713.6" y="227.2" width="10.6" height="10.6" rx="2" fill="#222228"><title>2026-12-24: 0 commits</title></rect>
-<rect x="713.6" y="240.0" width="10.6" height="10.6" rx="2" fill="#FF365B"><title>2026-12-25: 187 commits</title></rect>
-<text x="48" y="283" fill="#A3A3A3" font-size="10">2025-12-26 — 2026-12-25</text>
+<rect x="713.6" y="240.0" width="10.6" height="10.6" rx="2" fill="#FF365B"><title>2026-12-25: 189 commits</title></rect>
+<rect x="713.6" y="252.8" width="10.6" height="10.6" rx="2" fill="#FF365B"><title>2026-12-26: 25 commits</title></rect>
+<text x="48" y="283" fill="#A3A3A3" font-size="10">2025-12-27 — 2026-12-26</text>
 <text x="591" y="283" fill="#A3A3A3" font-size="10">Less</text>
 <rect x="623" y="274" width="10.6" height="10.6" rx="2" fill="#222228"/><rect x="636" y="274" width="10.6" height="10.6" rx="2" fill="#4C1020"/><rect x="649" y="274" width="10.6" height="10.6" rx="2" fill="#81162C"/><rect x="662" y="274" width="10.6" height="10.6" rx="2" fill="#C01B40"/><rect x="675" y="274" width="10.6" height="10.6" rx="2" fill="#FF365B"/>
 <text x="691" y="283" fill="#A3A3A3" font-size="10">More</text>
